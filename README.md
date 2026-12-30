@@ -1,35 +1,25 @@
-# Agile---Team--Project
-mini project for Agile practical
-#project objective
-to understand agile methodology and learn team collaboration using Github.
-#Team members
-1.Gunjan chaudhari
-2.Swamini chaudhari
-3.
-4.
-5.
+# Agile Team Project
 
+## Project Description
+This is a mini project developed as part of the Agile Processes practical.
 
-#project domain
-web application
+## Project Objective
+To understand Agile methodology and learn team collaboration using GitHub.
 
-#Technologies used
-HTML
-CSS
-JavaScript
-php
-MySQL
+## Team Members
+1. Gunjan Chaudhari
+2. Swamini Chaudhari
 
-#Features
-user login 
-Dashbord
-Data management
+## Project Domain
+Web Application
 
-#Branching strategy
-main: contains stables project code.
-feature-login: used for login feature development
-feature-dashboard: used for dashboard development
-feature-Api: used for API development
+## Technologies Used
+HTML, CSS, JavaScript, PHP, MySQL
 
-#project status 
-initial project setup completed.
+## Features
+- User Login
+- Dashboard
+- Data Management
+
+## Project Status
+Initial project setup completed.
