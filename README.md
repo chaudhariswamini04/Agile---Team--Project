@@ -9,6 +9,7 @@ To understand Agile methodology and learn team collaboration using GitHub.
 ## Team Members
 1. Gunjan Chaudhari
 2. Swamini Chaudhari
+3. Sakshi Badhe
 
 ## Project Domain
 Web Application
